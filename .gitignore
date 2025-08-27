@@ -1,0 +1,59 @@
+gitignore
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Optional eslint cache
+.eslintcache
+
+# Optional nyc instrumentation cache
+.nyc_output
+
+# Optional webpack cache
+.cache
+
+# Directories for compiled code
+dist/
+build/
+coverage/
+
+# Production build files
+npm-shrinkwrap.json*
+yarn-lock.json*
+package-lock.json
+
+# Environment variables
+.env
+.env.development
+.env.test
+.env.production
+.env.local
+.env.*.local
+
+# Editor directories and files
+.vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# macOS specific
+.localized
+
+# Windows specific
+ehthumbs.db
+Ehthumbs.db
